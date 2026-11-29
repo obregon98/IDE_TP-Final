@@ -8,5 +8,4 @@ Plata). Funciona como una red de sostén territorial para coordinar la asistenci
 más de 250 familias e infancias, optimizar la recepción de insumos y promover actividades
 educativas y culturales comunitarias.
 
-Por: Flor Obregon
-Legajo: 88230/9
+ Flor Obregon - 88230/9
